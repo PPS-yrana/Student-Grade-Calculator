@@ -1,0 +1,81 @@
+Student Grade Calculator - Test Cases
+
+----------------------------------------
+Test Case 1
+Input:
+Name: Priya
+Marks: 95
+
+Expected Output:
+Grade: A
+Excellent! Keep it up!
+
+----------------------------------------
+Test Case 2
+Input:
+Name: Rahul
+Marks: 85
+
+Expected Output:
+Grade: B
+Very Good! Keep going!
+
+----------------------------------------
+Test Case 3
+Input:
+Name: Anjali
+Marks: 75
+
+Expected Output:
+Grade: C
+Good Job! You can do better!
+
+----------------------------------------
+Test Case 4
+Input:
+Name: Aman
+Marks: 65
+
+Expected Output:
+Grade: D
+Keep Practicing!
+
+----------------------------------------
+Test Case 5
+Input:
+Name: Neha
+Marks: 45
+
+Expected Output:
+Grade: E
+You Passed! Work harder.
+
+----------------------------------------
+Test Case 6
+Input:
+Name: Karan
+Marks: 30
+
+Expected Output:
+Grade: F
+Don't Give Up! Try Again!
+
+----------------------------------------
+Test Case 7
+Input:
+Name: Riya
+Marks: -10
+
+Expected Output:
+Invalid marks! Please enter marks between 0 and 100.
+Program asks the user to enter the marks again.
+
+----------------------------------------
+Test Case 8
+Input:
+Name: Arjun
+Marks: 120
+
+Expected Output:
+Invalid marks! Please enter marks between 0 and 100.
+Program asks the user to enter the marks again.
