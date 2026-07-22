@@ -19,7 +19,7 @@ This project is designed for beginners to practice Python fundamentals such as f
 
 ## 🛠️ Technologies Used
 
-- Python 3
+- Python 3.14
 
 ---
 
