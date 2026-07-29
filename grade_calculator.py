@@ -1,8 +1,7 @@
 # Student Grade Calculator
 
-def calculate_grade(marks):  ## Function to calculate grade based on marks
-    if marks >= 90:          # Condition to check if marks are greater than or equal to 90
-        print("Grade: A")
+def calculate_grade(marks):  # Function to calculate grade based on marks
+    if marks >= 90:         
         print("Excellent! Keep it up!")
     elif marks >= 80:
         print("Grade: B")
